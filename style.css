@@ -1,0 +1,174 @@
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(240, 240, 184);
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+#overtext {
+    position: absolute;
+    top: 100%;
+    left: 25%;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 700;
+    color: chocolate;
+    background: rgba(255, 255, 255, 0.2);
+
+}
+#container img {
+    width: 420px;
+    height: 400px;
+    margin: 10px;
+}
+.entry_container {
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color:peachpuff;
+
+}
+.entry_container img {
+    width: 500px;
+    height: 490px;
+}
+
+.benefits_img{
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.benefits_img img{
+    width: 150px;
+    height: 150px;
+}
+
+.entry1{
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(234, 153, 123);
+}
+.entry1 img{
+     width: 330px;
+    height: 340px;
+}
+
+.entry2{
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color:rgb(217, 172, 156);
+}
+.entry2 img{
+     width: 330px;
+    height: 340px;
+}
+
+
+.entry3{
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(216, 217, 162);
+}
+.entry3 img{
+     width: 330px;
+    height: 340px;
+}
+
+.entry4{
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color:rgb(211, 230, 205);
+}
+.entry4 img{
+     width: 330px;
+    height: 340px;
+}
+
+
+.entry5{
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(236, 209, 138);
+}
+.entry5 img{
+     width: 330px;
+    height: 340px;
+}
+
+.entry6{
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color:rgb(183, 170, 132);
+}
+.entry6 img{
+     width: 330px;
+    height: 340px;
+}
+.des{
+    background-color: rgb(195, 225, 235);
+    height: 400px;
+}
+.des img{
+    width: 150px;
+    height: 150px;
+    margin-left: 10%;
+   
+}
+.icons{
+    display: flex;
+}
+.icons img{
+    width: 60px;
+    height: 50px;
+     margin-left: 10%;
+    margin-top: 50px;
+}
+
+.end{
+    
+    margin-left: 10%;
+}
+.link1{
+    color:brown;
+    text-decoration: none;
+    padding: 10px;
+    background-color: wheat;
+    border-radius: 50px;
+}
+.custom{
+	background-image:url('https://i.pinimg.com/736x/1f/67/39/1f6739596327dd1b9736589e9fe34802.jpg?hl=en-GB');
+	background-repeat: no-repeat;
+background-size: cover; background-position: center;
+    height: 1650px;
+    width: 1300px;
+    margin-left: 10%;
+}
+.i1,.i2,.i3,.i4,.i5,.i6,.i7,.i8,.i9,.i10,.i11,.i12,.i13,.i14,.i15{
+	background-color: rgb(240, 240, 184);
+    display: flex;
+    padding: 10px;
+    margin-left: 42px;
+    justify-content: space-evenly;
+    width: 1200px;
+    align-items: center;
+    border-radius: 50px;
+}
